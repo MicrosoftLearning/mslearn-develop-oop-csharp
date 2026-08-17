@@ -196,10 +196,10 @@ Use the following steps to complete this task:
 1. To add a constructor that initializes the properties of the `BankAccount` class, enter the following code:
 
     ```csharp
-    public BankAccount(int accountNumber, AccountType type, Customer accountHolder, double initialBalance = 0)
+    public BankAccount(BankAccountNumber accountNumber, BankAccountType type, AccountHolderDetails accountHolder, decimal initialBalance = 0)
     {
         AccountNumber = accountNumber;
-        Type = type;
+        AccountType = type;
         AccountHolder = accountHolder;
         Balance = initialBalance;
     }
